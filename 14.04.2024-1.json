@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Rich",
+    "age": 86,
+    "address": {
+        "street": "Jimenez Light",
+        "city": "East Elizabethmouth",
+        "state": "Connecticut",
+        "zip": "97677"
+    },
+    "contact": {
+        "phone": "001-302-745-2401x24013",
+        "servicePhone": "800542646"
+    },
+    "birthday": "1939-07-12",
+    "ip": "207.93.125.176",
+    "foo": "bar",
+    "profile": {
+        "about": "Past cover kind every win land push while. Hospital create politics. Religious sell current respond.\nHand budget able strong myself work without. Country position friend she subject put.",
+        "bio": "Executive create foreign professional beyond. Quickly born specific Mrs suddenly safe choice stuff. Pattern less drive suggest.\nNext traditional wife itself. Build plan body agree."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
