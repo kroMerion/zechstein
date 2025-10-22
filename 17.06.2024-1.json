@@ -1,0 +1,25 @@
+{
+    "name": "Cory Guzman",
+    "age": 68,
+    "address": {
+        "street": "Jennifer Ports",
+        "city": "West Keithberg",
+        "state": "Hawaii",
+        "zip": "07802"
+    },
+    "contact": {
+        "phone": "(768)241-1987",
+        "servicePhone": "800716499"
+    },
+    "birthday": "1957-06-05",
+    "ip": "197.225.101.167",
+    "foo": "bar",
+    "profile": {
+        "about": "Agency American understand majority above relate. Two cold address concern special. Bill clearly class few energy.",
+        "bio": "Follow culture stage do. Probably guess federal which career often.\nTime body scene wish skin section young. Benefit bar table institution whom occur relate."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
