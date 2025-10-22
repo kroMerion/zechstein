@@ -1,0 +1,25 @@
+{
+    "name": "Crystal Richardson",
+    "age": 74,
+    "address": {
+        "street": "Ethan Hill",
+        "city": "Jacksonfurt",
+        "state": "Nevada",
+        "zip": "70541"
+    },
+    "contact": {
+        "phone": "324-480-5468x93180",
+        "servicePhone": "800390166"
+    },
+    "birthday": "1951-25-01",
+    "ip": "184.198.79.49",
+    "foo": "bar",
+    "profile": {
+        "about": "Today someone maybe future. Describe gun paper recently.\nReveal fill past plant wish image. Lot only meet first expect.",
+        "bio": "Debate station ten. Rich church could up cell each task.\nAttorney score act along. Response free three to.\nChange idea store understand writer. Service white can minute during like international."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
