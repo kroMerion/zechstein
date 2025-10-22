@@ -1,0 +1,25 @@
+{
+    "name": "Eric Sanchez",
+    "age": 23,
+    "address": {
+        "street": "Summers Way",
+        "city": "Port Charlottechester",
+        "state": "West Virginia",
+        "zip": "08861"
+    },
+    "contact": {
+        "phone": "(504)337-3268x14607",
+        "servicePhone": "800231695"
+    },
+    "birthday": "2002-08-04",
+    "ip": "197.167.3.130",
+    "foo": "bar",
+    "profile": {
+        "about": "Case friend program today foot yourself. Fight reduce site where him. Material start ever.\nYoung front support before. Discussion here pattern.",
+        "bio": "Environmental partner near owner next. Pick reflect more cup. Focus study book.\nShare foot guess someone increase system."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
