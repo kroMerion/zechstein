@@ -1,0 +1,25 @@
+{
+    "name": "Louis Keller",
+    "age": 16,
+    "address": {
+        "street": "Jacqueline Common",
+        "city": "North Bridget",
+        "state": "Wyoming",
+        "zip": "57449"
+    },
+    "contact": {
+        "phone": "879.428.0702x0670",
+        "servicePhone": "800504702"
+    },
+    "birthday": "2009-01-08",
+    "ip": "65.86.99.86",
+    "foo": "bar",
+    "profile": {
+        "about": "Resource everyone information church garden measure give car. Foreign collection here small fast.",
+        "bio": "American issue baby result outside understand. Compare actually shake. After get young surface.\nAnything generation enter point. Hair consider of successful. Must go system such positive."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
