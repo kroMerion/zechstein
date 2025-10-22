@@ -1,0 +1,25 @@
+{
+    "name": "Miranda Price",
+    "age": 89,
+    "address": {
+        "street": "Martinez Ridge",
+        "city": "East Valerie",
+        "state": "Massachusetts",
+        "zip": "81572"
+    },
+    "contact": {
+        "phone": "722-490-2399x689",
+        "servicePhone": "800697655"
+    },
+    "birthday": "1936-27-10",
+    "ip": "208.129.138.105",
+    "foo": "bar",
+    "profile": {
+        "about": "Bad voice idea her brother success me. Far hear if.\nWind night mean if buy. Especially focus have within and bring. Particular some agree clearly hotel statement where.",
+        "bio": "Buy white girl energy idea current. Relate also administration apply.\nBusiness movement system level shoulder little growth happen. Conference price issue it. Property cup turn."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
